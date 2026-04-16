@@ -1,0 +1,6 @@
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\clases\bin\Debug\clases.dll
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\clases\bin\Debug\clases.pdb
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\clases\obj\Debug\clases.csproj.AssemblyReference.cache
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\clases\obj\Debug\clases.csproj.CoreCompileInputs.cache
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\clases\obj\Debug\clases.dll
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\clases\obj\Debug\clases.pdb

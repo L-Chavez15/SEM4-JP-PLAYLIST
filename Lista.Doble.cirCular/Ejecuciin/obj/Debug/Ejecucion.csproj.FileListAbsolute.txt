@@ -1,0 +1,10 @@
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\bin\Debug\Ejecuciin.exe.config
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\bin\Debug\Ejecuciin.exe
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\bin\Debug\Ejecuciin.pdb
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\bin\Debug\clases.dll
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\bin\Debug\clases.pdb
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\obj\Debug\Ejecucion.csproj.AssemblyReference.cache
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\obj\Debug\Ejecucion.csproj.CoreCompileInputs.cache
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\obj\Debug\Ejecucion.csproj.Up2Date
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\obj\Debug\Ejecuciin.exe
+D:\DISEÑO Y ARQUITECTURA\Lista.Doble.cirvular\Ejecuciin\obj\Debug\Ejecuciin.pdb
